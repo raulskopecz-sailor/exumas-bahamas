@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_82fa9a2c8d4a2181c58e641c15b48853 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_82fa9a2c8d4a2181c58e641c15b48853" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_82fa9a2c8d4a2181c58e641c15b48853 = L.map(
+                "map_82fa9a2c8d4a2181c58e641c15b48853",
+                {
+                    center: [24.2, -76.6],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 7,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e914f8670f27f8a62e95d22004bfa9f3 = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var marker_70ac5db8b1aacbf7740ee17f3e2b4f49 = L.marker(
+                [25.078, -77.34],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_0e7be389df5c466f501a08cb35f46829 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_70ac5db8b1aacbf7740ee17f3e2b4f49.setIcon(icon_0e7be389df5c466f501a08cb35f46829);
+        
+    
+        var popup_561a503603e1370a2f47d0ae7f9b5df1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d5e3bdc3e313df7be0c219bca11f3c27 = $(`<div id="html_d5e3bdc3e313df7be0c219bca11f3c27" style="width: 100.0%; height: 100.0%;"><b>Day 1: Nassau</b><br>Start your trip, provision, and sail to Highbourne Cay.</div>`)[0];
+            popup_561a503603e1370a2f47d0ae7f9b5df1.setContent(html_d5e3bdc3e313df7be0c219bca11f3c27);
+        
+
+        marker_70ac5db8b1aacbf7740ee17f3e2b4f49.bindPopup(popup_561a503603e1370a2f47d0ae7f9b5df1)
+        ;
+
+        
+    
+    
+            marker_70ac5db8b1aacbf7740ee17f3e2b4f49.bindTooltip(
+                `<div>
+                     Day 1: Nassau
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0661dbac0d3c082d7e283d09881533ff = L.marker(
+                [24.71, -76.82],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_8bb6cb9ec39bbe9be71ed097e39e3c28 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_0661dbac0d3c082d7e283d09881533ff.setIcon(icon_8bb6cb9ec39bbe9be71ed097e39e3c28);
+        
+    
+        var popup_5a00ea86b5c713d7ac6264dda3611ccc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c26595b45d137b9eccfa25e04c9969a7 = $(`<div id="html_c26595b45d137b9eccfa25e04c9969a7" style="width: 100.0%; height: 100.0%;"><b>Day 1: Highbourne Cay</b><br>Great marina, dinner at Xuma, nurse sharks.</div>`)[0];
+            popup_5a00ea86b5c713d7ac6264dda3611ccc.setContent(html_c26595b45d137b9eccfa25e04c9969a7);
+        
+
+        marker_0661dbac0d3c082d7e283d09881533ff.bindPopup(popup_5a00ea86b5c713d7ac6264dda3611ccc)
+        ;
+
+        
+    
+    
+            marker_0661dbac0d3c082d7e283d09881533ff.bindTooltip(
+                `<div>
+                     Day 1: Highbourne Cay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8388f48f843a08cefee0d0a5a86bc419 = L.marker(
+                [24.602, -76.82],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_c1b76a6730bdf10998fe3b1bc6a1d164 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8388f48f843a08cefee0d0a5a86bc419.setIcon(icon_c1b76a6730bdf10998fe3b1bc6a1d164);
+        
+    
+        var popup_6095d667c5fdd8e9fb008922f5d45e35 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c9d17006acf4a0f04bcc687383cbcc69 = $(`<div id="html_c9d17006acf4a0f04bcc687383cbcc69" style="width: 100.0%; height: 100.0%;"><b>Day 2: Norman’s Cay</b><br>Snorkel the sunken DC-3, beach picnic.</div>`)[0];
+            popup_6095d667c5fdd8e9fb008922f5d45e35.setContent(html_c9d17006acf4a0f04bcc687383cbcc69);
+        
+
+        marker_8388f48f843a08cefee0d0a5a86bc419.bindPopup(popup_6095d667c5fdd8e9fb008922f5d45e35)
+        ;
+
+        
+    
+    
+            marker_8388f48f843a08cefee0d0a5a86bc419.bindTooltip(
+                `<div>
+                     Day 2: Norman’s Cay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7be57013f04d160111924bf0c5c23036 = L.marker(
+                [24.403, -76.622],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_740966010145a7bbdaff6a0097ad4970 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_7be57013f04d160111924bf0c5c23036.setIcon(icon_740966010145a7bbdaff6a0097ad4970);
+        
+    
+        var popup_d1b0b19c3caf7c1c441f793070303dab = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bc84e5c2cbc1b8788b0280ae3cb2f5ac = $(`<div id="html_bc84e5c2cbc1b8788b0280ae3cb2f5ac" style="width: 100.0%; height: 100.0%;"><b>Day 3-4: Warderick Wells</b><br>Moor in north field, Boo Boo Hill, snorkel Emerald Rock.</div>`)[0];
+            popup_d1b0b19c3caf7c1c441f793070303dab.setContent(html_bc84e5c2cbc1b8788b0280ae3cb2f5ac);
+        
+
+        marker_7be57013f04d160111924bf0c5c23036.bindPopup(popup_d1b0b19c3caf7c1c441f793070303dab)
+        ;
+
+        
+    
+    
+            marker_7be57013f04d160111924bf0c5c23036.bindTooltip(
+                `<div>
+                     Day 3-4: Warderick Wells
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9bde65bf7677219105b9092808664918 = L.marker(
+                [24.17, -76.439],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_1385812af656672a07a44c0485e4ce1f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9bde65bf7677219105b9092808664918.setIcon(icon_1385812af656672a07a44c0485e4ce1f);
+        
+    
+        var popup_3452f424851c5f20a532a4ef098e08cb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e1de4fcf0e42b05d0cfcc671443a2922 = $(`<div id="html_e1de4fcf0e42b05d0cfcc671443a2922" style="width: 100.0%; height: 100.0%;"><b>Day 5: Staniel Cay</b><br>Swimming pigs, Thunderball Grotto, Yacht Club stop.</div>`)[0];
+            popup_3452f424851c5f20a532a4ef098e08cb.setContent(html_e1de4fcf0e42b05d0cfcc671443a2922);
+        
+
+        marker_9bde65bf7677219105b9092808664918.bindPopup(popup_3452f424851c5f20a532a4ef098e08cb)
+        ;
+
+        
+    
+    
+            marker_9bde65bf7677219105b9092808664918.bindTooltip(
+                `<div>
+                     Day 5: Staniel Cay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_88068af4f80ff41c05826fe8e7e849ff = L.marker(
+                [24.269, -76.518],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_541de3c68d2e30f1501c67dbbaf27111 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_88068af4f80ff41c05826fe8e7e849ff.setIcon(icon_541de3c68d2e30f1501c67dbbaf27111);
+        
+    
+        var popup_2a6f03ea7d18ae5b15c621f8d306c477 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1ed1fc90254b3688f97dcce910f1c56c = $(`<div id="html_1ed1fc90254b3688f97dcce910f1c56c" style="width: 100.0%; height: 100.0%;"><b>Day 6: Compass Cay</b><br>Swim with nurse sharks, visit Pipe Creek sandbar.</div>`)[0];
+            popup_2a6f03ea7d18ae5b15c621f8d306c477.setContent(html_1ed1fc90254b3688f97dcce910f1c56c);
+        
+
+        marker_88068af4f80ff41c05826fe8e7e849ff.bindPopup(popup_2a6f03ea7d18ae5b15c621f8d306c477)
+        ;
+
+        
+    
+    
+            marker_88068af4f80ff41c05826fe8e7e849ff.bindTooltip(
+                `<div>
+                     Day 6: Compass Cay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_924b31961d10ea6f5f8e5a91e0f1ecac = L.marker(
+                [24.532, -76.788],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_7997618428bba18ccddecf89629dde7a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_924b31961d10ea6f5f8e5a91e0f1ecac.setIcon(icon_7997618428bba18ccddecf89629dde7a);
+        
+    
+        var popup_dbc34858a6fc810b79b7ced766847928 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_229d7fb0adfc20a1588226d4de6944de = $(`<div id="html_229d7fb0adfc20a1588226d4de6944de" style="width: 100.0%; height: 100.0%;"><b>Day 7: Shroud Cay</b><br>Explore mangrove creeks, 'Washing Machine' snorkel.</div>`)[0];
+            popup_dbc34858a6fc810b79b7ced766847928.setContent(html_229d7fb0adfc20a1588226d4de6944de);
+        
+
+        marker_924b31961d10ea6f5f8e5a91e0f1ecac.bindPopup(popup_dbc34858a6fc810b79b7ced766847928)
+        ;
+
+        
+    
+    
+            marker_924b31961d10ea6f5f8e5a91e0f1ecac.bindTooltip(
+                `<div>
+                     Day 7: Shroud Cay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8f4630b3ee3284257b222cc8319e8f98 = L.marker(
+                [24.745, -76.84],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_0102e40d909a3963a2d906fdc08d989b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8f4630b3ee3284257b222cc8319e8f98.setIcon(icon_0102e40d909a3963a2d906fdc08d989b);
+        
+    
+        var popup_71ee497dfcf32865340b2c1579424172 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e0d0ef1706533edbc5eb43d41a99c125 = $(`<div id="html_e0d0ef1706533edbc5eb43d41a99c125" style="width: 100.0%; height: 100.0%;"><b>Day 8: Allen’s Cay</b><br>Rock iguanas on Leaf Cay, sunset beach.</div>`)[0];
+            popup_71ee497dfcf32865340b2c1579424172.setContent(html_e0d0ef1706533edbc5eb43d41a99c125);
+        
+
+        marker_8f4630b3ee3284257b222cc8319e8f98.bindPopup(popup_71ee497dfcf32865340b2c1579424172)
+        ;
+
+        
+    
+    
+            marker_8f4630b3ee3284257b222cc8319e8f98.bindTooltip(
+                `<div>
+                     Day 8: Allen’s Cay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_811e53b6ed35e771a91b457c8887bdfd = L.marker(
+                [25.083, -77.21],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_b5c96f98e7cef6f14895bfb07d319d79 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_811e53b6ed35e771a91b457c8887bdfd.setIcon(icon_b5c96f98e7cef6f14895bfb07d319d79);
+        
+    
+        var popup_f98f4c3ebf788d40391fe4d846f79727 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_93348e6559dfafd417a0ff8bf2cbb486 = $(`<div id="html_93348e6559dfafd417a0ff8bf2cbb486" style="width: 100.0%; height: 100.0%;"><b>Day 9: Rose Island</b><br>Last night anchorage, close to Nassau.</div>`)[0];
+            popup_f98f4c3ebf788d40391fe4d846f79727.setContent(html_93348e6559dfafd417a0ff8bf2cbb486);
+        
+
+        marker_811e53b6ed35e771a91b457c8887bdfd.bindPopup(popup_f98f4c3ebf788d40391fe4d846f79727)
+        ;
+
+        
+    
+    
+            marker_811e53b6ed35e771a91b457c8887bdfd.bindTooltip(
+                `<div>
+                     Day 9: Rose Island
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f39a894cdac840694076a43d8eb79aab = L.marker(
+                [25.078, -77.34],
+                {}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+    
+            var icon_f12aff7fd8f0ca19a28a559d9f28868f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f39a894cdac840694076a43d8eb79aab.setIcon(icon_f12aff7fd8f0ca19a28a559d9f28868f);
+        
+    
+        var popup_88b48c7a15c778ec780e4ae52432a068 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0e16c4c879f201c831cfaedc1e123d76 = $(`<div id="html_0e16c4c879f201c831cfaedc1e123d76" style="width: 100.0%; height: 100.0%;"><b>Day 10: Nassau</b><br>Return boat, refuel, disembark.</div>`)[0];
+            popup_88b48c7a15c778ec780e4ae52432a068.setContent(html_0e16c4c879f201c831cfaedc1e123d76);
+        
+
+        marker_f39a894cdac840694076a43d8eb79aab.bindPopup(popup_88b48c7a15c778ec780e4ae52432a068)
+        ;
+
+        
+    
+    
+            marker_f39a894cdac840694076a43d8eb79aab.bindTooltip(
+                `<div>
+                     Day 10: Nassau
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_248a5505882bc40b06f0e2903430d74f = L.polyline(
+                [[25.078, -77.34], [24.71, -76.82], [24.602, -76.82], [24.403, -76.622], [24.17, -76.439], [24.269, -76.518], [24.532, -76.788], [24.745, -76.84], [25.083, -77.21], [25.078, -77.34]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_82fa9a2c8d4a2181c58e641c15b48853);
+        
+</script>
+</html>
